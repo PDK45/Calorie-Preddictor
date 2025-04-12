@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calorie Predictor</title>
+</head>
+<body>
+    <h2>🔥 Calorie Burn Predictor</h2>
+    <form method="POST" action="/predict">
+        <label>Exercise Minutes:</label><br>
+        <input type="text" name="minutes" required><br><br>
+        <button type="submit">Predict</button>
+    </form>
+    <br>
+    {% if prediction_text %}
+        <h3>{{ prediction_text }}</h3>
+    {% endif %}
+</body>
+</html>
